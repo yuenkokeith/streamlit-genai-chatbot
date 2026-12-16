@@ -14,6 +14,11 @@ st.set_page_config(
 )
 
 st.title("⚞^◕⩊◕^⚟ Generative AI Chatbot")
+st.write("Hello! This is Sin Yuen Ko my GenAI Chatbot")
+st.write("Technology Stack: LLM / Groq / OpenAI / model: gpt-oss-120b / Python")
+#st.markdown("You can use **bold**, *italics*, and [links](https://streamlit.io).")
+#st.text("This is fixed-width plain text.")
+#st.caption("This is a small caption.")
 
 # initiate chat history
 if "chat_history" not in st.session_state:
