@@ -56,6 +56,6 @@ if user_prompt:
         st.markdown(assistant_response)
 
 
-st.divider(gap="small", width="stretch")
-url = "https://sinyuenko-genai-rag-document.streamlit.app/"
-st.markdown(f"visit my other [RAG-powered GenAI APP]({url}) for details.")
+# st.divider(gap="small", width="stretch")
+# url = "https://sinyuenko-genai-rag-document.streamlit.app/"
+# st.markdown(f"visit my other [RAG-powered GenAI APP]({url}) for details.")
