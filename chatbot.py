@@ -35,14 +35,10 @@ llm = ChatGroq(
      temperature=0.0,
 )
 
+st.link_button("🚀 Or visit my other RAG-powered GenAI APP", "https://sinyuenko-genai-rag-document.streamlit.app/")
+
 # input box
 user_prompt = st.chat_input("Ask Chatbot...")
-
-
-st.link_button("🚀 Go to RAG-powered GenAI APP", "https://sinyuenko-genai-rag-document.streamlit.app/")
-
-url = "https://sinyuenko-genai-rag-document.streamlit.app/"
-st.markdown(f"Go to the [RAG-powered GenAI APP]({url}) for details.")
 
 if user_prompt:
     st.chat_message("user").markdown(user_prompt)
@@ -58,3 +54,8 @@ if user_prompt:
 
     with st.chat_message("assistant"):
         st.markdown(assistant_response)
+
+
+st.divider(gap="small", width="stretch")
+url = "https://sinyuenko-genai-rag-document.streamlit.app/"
+st.markdown(f"visit my other [RAG-powered GenAI APP]({url}) for details.")
