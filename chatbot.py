@@ -41,7 +41,8 @@ user_prompt = st.chat_input("Ask Chatbot...")
 
 st.link_button("🚀 Go to RAG-powered GenAI APP", "https://sinyuenko-genai-rag-document.streamlit.app/")
 
-
+url = "https://docs.streamlit.io"
+st.markdown(f"Go to the [RAG-powered GenAI APP]({url}) for details.")
 
 if user_prompt:
     st.chat_message("user").markdown(user_prompt)
