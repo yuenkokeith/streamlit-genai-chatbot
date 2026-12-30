@@ -38,6 +38,11 @@ llm = ChatGroq(
 # input box
 user_prompt = st.chat_input("Ask Chatbot...")
 
+
+st.link_button("🚀 Go to RAG-powered GenAI APP", "https://sinyuenko-genai-rag-document.streamlit.app/")
+
+
+
 if user_prompt:
     st.chat_message("user").markdown(user_prompt)
     st.session_state.chat_history.append({"role": "user", "content": user_prompt})
