@@ -36,6 +36,7 @@ llm = ChatGroq(
 )
 
 st.link_button("🚀 Or visit my other RAG-powered GenAI APP", "https://sinyuenko-genai-rag-document.streamlit.app/")
+st.link_button("🚀 Or visit my other GenAI with CrewAI - Multi-Agents System", "https://sinyuenko-genai-multi-ai-agents-system.streamlit.app/")
 
 # input box
 user_prompt = st.chat_input("Ask Chatbot...")
