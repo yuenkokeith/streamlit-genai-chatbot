@@ -39,7 +39,9 @@ st.link_button("🚀 Or visit my other RAG-powered GenAI APP", "https://sinyuenk
 st.link_button("🚀 Or visit my other GenAI with CrewAI - Multi-Agents System", "https://sinyuenko-genai-multi-ai-agents-system.streamlit.app/")
 
 # input box
-user_prompt = st.chat_input("Ask Chatbot...")
+st.write("After the upload is completed, the content will be stored to a vectorDB for LLM to access and use it to answer your question")
+st.divider()
+user_prompt = st.chat_input("Please type your question to ask AI Chatbot for help")
 
 if user_prompt:
     st.chat_message("user").markdown(user_prompt)
